@@ -1,0 +1,27 @@
+{
+  "service": "CREATOR",
+  "cspDomains": {
+    "connect-src": [
+      "https://creator.zoho.com",
+      "https://www.zohoapis.com",
+      "https://creatorapp.zoho.com",
+      "https://*.zoho.com",
+      "https://*.zohoapis.com"
+    ],
+    "script-src": [
+      "https://static.zohocdn.com",
+      "https://js.zohostatic.com",
+      "https://cdn.jsdelivr.net"
+    ],
+    "style-src": [
+      "https://cdn.jsdelivr.net",
+      "'unsafe-inline'"
+    ],
+    "img-src": [
+      "data:",
+      "https://static.zohocdn.com",
+      "https://*.zohocdn.com"
+    ]
+  },
+  "config": []
+}
